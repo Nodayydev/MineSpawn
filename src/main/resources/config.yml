@@ -1,0 +1,42 @@
+# Világnevek és teleportálási helyek
+worlds:
+  vilag: Vilag
+  lobby: Lobby
+  kihivas: Kihivas # Szabadon használható további világbeállításnak
+
+locations:
+  lobby:
+    world: Lobby
+    x: 0
+    y: 66
+    z: 0
+    yaw: 0
+    pitch: 0
+  vilag-spawn:
+    world: Vilag
+    x: 333
+    y: 65
+    z: 33
+    yaw: 0
+    pitch: 0
+  # A /spawn mindig az aktuális világ saját spawnjára visz.
+  # További világokhoz megadható saját spawn. Ha hiányzik, a világ Minecraft-spawnja lesz használva.
+  # remenyhc-spawn:
+  #   world: remenyhc
+  #   x: 0
+  #   y: 64
+  #   z: 0
+  #   yaw: 0
+  #   pitch: 0
+
+# Milyen gyakran mentse a Vilagban lévő játékosok pozícióját.
+position-save-interval-minutes: 5
+
+messages:
+  lobby: '&aVisszatértél a Lobbyba.'
+  spawn: '&aA világ spawnjára teleportáltál.'
+  vilag-last-position: '&aVisszatértél az utolsó helyedre.'
+  vilag-no-position: '&eMég nincs mentett helyed, ezért a világ spawnjára kerültél.'
+  world-not-found: '&cA beállított világ nem található vagy nincs betöltve.'
+  no-permission: '&cNincs jogosultságod ehhez.'
+  reloaded: '&aA MineSpawn konfigurációja újratöltve.'

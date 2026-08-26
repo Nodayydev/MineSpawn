@@ -1,0 +1,19 @@
+name: MineSpawn
+version: 1.0.0
+main: hu.nodayy.minespawn.Main
+api-version: '1.21'
+author: nodayy
+commands:
+  lobby:
+    description: Teleportálás a lobbyba.
+  spawn:
+    description: Teleportálás a világ spawnjára.
+  vilag:
+    description: Visszatérés az utolsó mentett világpozícióhoz.
+  minespawn:
+    description: MineSpawn adminisztráció.
+    permission: minespawn.admin
+permissions:
+  minespawn.admin:
+    description: Konfiguráció újratöltése.
+    default: op
